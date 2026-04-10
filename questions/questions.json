@@ -1,0 +1,52 @@
+[
+    {
+        "question": "Quel langage est utilisé pour styliser une page web ?",
+        "answer": ["CSS", "Python", "Java", "C++"],
+        "correct": "CSS"
+    },
+    {
+        "question": "Que signifie HTML ?",
+        "answer": ["HyperText Markup Language", "High Tech Modern Language", "HyperText Modern Links", "Home Tool Markup Language"],
+        "correct": "HyperText Markup Language"
+    },
+    {
+        "question": "Quel est le résultat de 5 % 2 en JavaScript ?",
+        "answer": ["1", "2", "0", "3"],
+        "correct": "1"
+    },
+    {
+        "question": "Quelle balise HTML crée un lien ?",
+        "answer": ["<a>", "<link>", "<href>", "<url>"],
+        "correct": "<a>"
+    },
+    {
+        "question": "Quel mot clé déclare une variable constante en JavaScript ?",
+        "answer": ["const", "let", "var", "fixed"],
+        "correct": "const"
+    },
+    {
+        "question": "Qu'est-ce que le DOM ?",
+        "answer": ["Document Object Model", "Data Object Management", "Digital Oriented Module", "Document Oriented Memory"],
+        "correct": "Document Object Model"
+    },
+    {
+        "question": "Quel opérateur compare valeur ET type en JavaScript ?",
+        "answer": ["===", "==", "!=", "=>"],
+        "correct": "==="
+    },
+    {
+        "question": "Quelle méthode ajoute un élément à la fin d'un tableau ?",
+        "answer": ["push()", "pop()", "shift()", "splice()"],
+        "correct": "push()"
+    },
+    {
+        "question": "Qu'est-ce que CSS Flexbox ?",
+        "answer": ["Un système de mise en page 1D", "Un langage de programmation", "Une base de données", "Un framework JavaScript"],
+        "correct": "Un système de mise en page 1D"
+    },
+    {
+        "question": "Quel protocole est utilisé pour les requêtes web ?",
+        "answer": ["HTTP", "FTP", "SMTP", "SSH"],
+        "correct": "HTTP"
+    }
+]
