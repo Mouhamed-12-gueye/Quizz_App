@@ -1,47 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="quizz.css">
     <script src="quizz.js" defer></script>
-    <title>Document</title>
+    <title>Quizz App</title>
 </head>
 <body>
     <header>
         <div>
-            <h1>Quizz App <img src="Image/quiz.png" style="max-width: 50px; max-height: 50px;"></h1>
+            <h1>Quizz App 🧠</h1>
         </div>
         <div id="nombre">
             <h4 id="nbQuestions"></h4>
             <h4 id="points"></h4>
         </div>
     </header>
-    <!--Acccueil et renseingnement des infos-->
+ 
     <div class="mode">
         <input type="checkbox" id="clairSombre"><span id="nomMode">Mode Sombre</span>
     </div>
+ 
+    <!-- Accueil -->
     <div id="start">
-        <h1>Bienvenue au quizz!</h1>
-        <h2>Qui etes vous?</h2>
+        <h1>Bienvenue au quizz ! 🎯</h1>
+        <h2>Qui êtes-vous ?</h2>
         <input type="text" id="prenom" placeholder="Prénom">
         <input type="text" id="nom" placeholder="Nom">
+ 
+        <div id="choixNbQuestions">
+            <label for="nbQuestionsChoix">Nombre de questions :</label>
+            <select id="nbQuestionsChoix">
+                <option value="5">5 questions</option>
+                <option value="10" selected>10 questions</option>
+                <option value="15">15 questions</option>
+                <option value="all">Toutes</option>
+            </select>
+        </div>
+ 
         <button id="startBtn">Commencer</button>
     </div>
+ 
+    <!-- Quizz -->
     <div id="quizz" style="display:none">
-        <div id="div-load"><progress id="loader"></progress></div>
-        <h2 id="question"></h2>
-        <div id="answer">
-            <button class="answer"></button>
-            <button class="answer"></button>
-            <button class="answer"></button>
-            <button class="answer"></button>
+        <div id="div-load">
+            <progress id="loader"></progress>
+            <div id="timer-container">
+                <span id="timer-text">⏱️ <span id="timerEl">15</span>s</span>
+                <div id="timer-bar-bg"><div id="timer-bar"></div></div>
+            </div>
         </div>
-        <button id="next">Suivant</button>
+        <div id="question-wrapper">
+            <h2 id="question"></h2>
+            <div id="answer">
+                <button class="answer"></button>
+                <button class="answer"></button>
+                <button class="answer"></button>
+                <button class="answer"></button>
+            </div>
+        </div>
+        <button id="next" disabled>Suivant</button>
     </div>
+ 
+    <!-- Résultat -->
     <div id="result">
         <h2 id="score"></h2>
+        <div id="stats">
+            <span id="statBonnes">✅ 0 bonnes</span>
+            <span id="statMauvaises">❌ 0 mauvaises</span>
+            <span id="statSautees">⏭️ 0 sans réponse</span>
+        </div>
         <button id="restart">Recommencer</button>
     </div>
 </body>
 </html>
+ 

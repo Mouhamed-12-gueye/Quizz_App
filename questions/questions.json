@@ -1,52 +1,322 @@
 [
     {
-        "question": "Quel langage est utilisé pour styliser une page web ?",
-        "answer": ["CSS", "Python", "Java", "C++"],
-        "correct": "CSS"
+        "question": "Quelle est la capitale de la France ?",
+        "answer": ["Paris", "Lyon", "Marseille", "Bordeaux"],
+        "correct": "Paris"
     },
     {
-        "question": "Que signifie HTML ?",
-        "answer": ["HyperText Markup Language", "High Tech Modern Language", "HyperText Modern Links", "Home Tool Markup Language"],
-        "correct": "HyperText Markup Language"
+        "question": "Quel est le plus grand océan du monde ?",
+        "answer": ["Pacifique", "Atlantique", "Indien", "Arctique"],
+        "correct": "Pacifique"
     },
     {
-        "question": "Quel est le résultat de 5 % 2 en JavaScript ?",
-        "answer": ["1", "2", "0", "3"],
-        "correct": "1"
+        "question": "Quel est le pays le plus peuplé du monde ?",
+        "answer": ["Inde", "Chine", "États-Unis", "Brésil"],
+        "correct": "Inde"
     },
     {
-        "question": "Quelle balise HTML crée un lien ?",
-        "answer": ["<a>", "<link>", "<href>", "<url>"],
-        "correct": "<a>"
+        "question": "Quelle est la capitale du Brésil ?",
+        "answer": ["Brasilia", "Rio de Janeiro", "São Paulo", "Salvador"],
+        "correct": "Brasilia"
     },
     {
-        "question": "Quel mot clé déclare une variable constante en JavaScript ?",
-        "answer": ["const", "let", "var", "fixed"],
-        "correct": "const"
+        "question": "Quel est le plus long fleuve du monde ?",
+        "answer": ["Le Nil", "L'Amazone", "Le Mississippi", "Le Yangtsé"],
+        "correct": "Le Nil"
     },
     {
-        "question": "Qu'est-ce que le DOM ?",
-        "answer": ["Document Object Model", "Data Object Management", "Digital Oriented Module", "Document Oriented Memory"],
-        "correct": "Document Object Model"
+        "question": "Sur quel continent se trouve le Sahara ?",
+        "answer": ["Afrique", "Asie", "Australie", "Amérique du Sud"],
+        "correct": "Afrique"
     },
     {
-        "question": "Quel opérateur compare valeur ET type en JavaScript ?",
-        "answer": ["===", "==", "!=", "=>"],
-        "correct": "==="
+        "question": "Quelle est la capitale du Japon ?",
+        "answer": ["Tokyo", "Osaka", "Kyoto", "Hiroshima"],
+        "correct": "Tokyo"
     },
     {
-        "question": "Quelle méthode ajoute un élément à la fin d'un tableau ?",
-        "answer": ["push()", "pop()", "shift()", "splice()"],
-        "correct": "push()"
+        "question": "Quel pays possède le plus grand territoire au monde ?",
+        "answer": ["Russie", "Canada", "États-Unis", "Chine"],
+        "correct": "Russie"
     },
     {
-        "question": "Qu'est-ce que CSS Flexbox ?",
-        "answer": ["Un système de mise en page 1D", "Un langage de programmation", "Une base de données", "Un framework JavaScript"],
-        "correct": "Un système de mise en page 1D"
+        "question": "Quelle est la plus haute montagne du monde ?",
+        "answer": ["L'Everest", "Le K2", "Le Kilimandjaro", "Le Mont Blanc"],
+        "correct": "L'Everest"
     },
     {
-        "question": "Quel protocole est utilisé pour les requêtes web ?",
-        "answer": ["HTTP", "FTP", "SMTP", "SSH"],
-        "correct": "HTTP"
+        "question": "Combien de continents y a-t-il sur Terre ?",
+        "answer": ["7", "5", "6", "8"],
+        "correct": "7"
+    },
+    {
+        "question": "En quelle année a eu lieu la Révolution française ?",
+        "answer": ["1789", "1776", "1804", "1815"],
+        "correct": "1789"
+    },
+    {
+        "question": "Qui a découvert l'Amérique en 1492 ?",
+        "answer": ["Christophe Colomb", "Vasco de Gama", "Magellan", "Amerigo Vespucci"],
+        "correct": "Christophe Colomb"
+    },
+    {
+        "question": "Quelle guerre s'est terminée en 1945 ?",
+        "answer": ["La Seconde Guerre mondiale", "La Première Guerre mondiale", "La guerre de Corée", "La guerre du Vietnam"],
+        "correct": "La Seconde Guerre mondiale"
+    },
+    {
+        "question": "Qui était le premier président des États-Unis ?",
+        "answer": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "Benjamin Franklin"],
+        "correct": "George Washington"
+    },
+    {
+        "question": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+        "answer": ["1969", "1965", "1972", "1959"],
+        "correct": "1969"
+    },
+    {
+        "question": "Quel empire a construit le Colisée de Rome ?",
+        "answer": ["L'Empire romain", "L'Empire grec", "L'Empire byzantin", "L'Empire ottoman"],
+        "correct": "L'Empire romain"
+    },
+    {
+        "question": "Qui a peint la Joconde ?",
+        "answer": ["Léonard de Vinci", "Michel-Ange", "Raphaël", "Botticelli"],
+        "correct": "Léonard de Vinci"
+    },
+    {
+        "question": "En quelle année le mur de Berlin est-il tombé ?",
+        "answer": ["1989", "1991", "1985", "1979"],
+        "correct": "1989"
+    },
+    {
+        "question": "Quelle civilisation a construit les pyramides de Gizeh ?",
+        "answer": ["Les Égyptiens", "Les Romains", "Les Grecs", "Les Mayas"],
+        "correct": "Les Égyptiens"
+    },
+    {
+        "question": "Qui était Napoléon Bonaparte ?",
+        "answer": ["Empereur des Français", "Roi de France", "Général anglais", "Président de la République"],
+        "correct": "Empereur des Français"
+    },
+    {
+        "question": "Qui a écrit 'Les Misérables' ?",
+        "answer": ["Victor Hugo", "Émile Zola", "Gustave Flaubert", "Alexandre Dumas"],
+        "correct": "Victor Hugo"
+    },
+    {
+        "question": "Qui a écrit 'Don Quichotte' ?",
+        "answer": ["Miguel de Cervantes", "Lope de Vega", "Federico García Lorca", "Jorge Luis Borges"],
+        "correct": "Miguel de Cervantes"
+    },
+    {
+        "question": "Qui a écrit '1984' ?",
+        "answer": ["George Orwell", "Aldous Huxley", "Ray Bradbury", "H.G. Wells"],
+        "correct": "George Orwell"
+    },
+    {
+        "question": "Quel auteur français a écrit 'Le Petit Prince' ?",
+        "answer": ["Antoine de Saint-Exupéry", "Marcel Proust", "Albert Camus", "Jean-Paul Sartre"],
+        "correct": "Antoine de Saint-Exupéry"
+    },
+    {
+        "question": "Qui a écrit 'Roméo et Juliette' ?",
+        "answer": ["William Shakespeare", "Charles Dickens", "Victor Hugo", "Johann Wolfgang von Goethe"],
+        "correct": "William Shakespeare"
+    },
+    {
+        "question": "Quel auteur a écrit 'L'Étranger' ?",
+        "answer": ["Albert Camus", "Jean-Paul Sartre", "Simone de Beauvoir", "André Gide"],
+        "correct": "Albert Camus"
+    },
+    {
+        "question": "Dans quel livre trouve-t-on le personnage de Hermione Granger ?",
+        "answer": ["Harry Potter", "Le Seigneur des Anneaux", "Narnia", "Twilight"],
+        "correct": "Harry Potter"
+    },
+    {
+        "question": "Qui a écrit 'Madame Bovary' ?",
+        "answer": ["Gustave Flaubert", "Victor Hugo", "Stendhal", "Honoré de Balzac"],
+        "correct": "Gustave Flaubert"
+    },
+    {
+        "question": "Quelle est la formule chimique de l'eau ?",
+        "answer": ["H2O", "CO2", "O2", "H2SO4"],
+        "correct": "H2O"
+    },
+    {
+        "question": "Combien de planètes y a-t-il dans notre système solaire ?",
+        "answer": ["8", "9", "7", "10"],
+        "correct": "8"
+    },
+    {
+        "question": "Quelle est la vitesse de la lumière ?",
+        "answer": ["300 000 km/s", "150 000 km/s", "500 000 km/s", "100 000 km/s"],
+        "correct": "300 000 km/s"
+    },
+    {
+        "question": "Quel scientifique a découvert la gravité ?",
+        "answer": ["Isaac Newton", "Albert Einstein", "Galilée", "Nikola Tesla"],
+        "correct": "Isaac Newton"
+    },
+    {
+        "question": "De quoi est composé l'air principalement ?",
+        "answer": ["Azote", "Oxygène", "Dioxyde de carbone", "Hydrogène"],
+        "correct": "Azote"
+    },
+    {
+        "question": "Quelle planète est la plus proche du Soleil ?",
+        "answer": ["Mercure", "Vénus", "Mars", "Terre"],
+        "correct": "Mercure"
+    },
+    {
+        "question": "Combien d'os compte le corps humain adulte ?",
+        "answer": ["206", "212", "198", "220"],
+        "correct": "206"
+    },
+    {
+        "question": "Quel organe pompe le sang dans le corps humain ?",
+        "answer": ["Le cœur", "Le foie", "Le poumon", "Le rein"],
+        "correct": "Le cœur"
+    },
+    {
+        "question": "Quel est le symbole chimique de l'or ?",
+        "answer": ["Au", "Ag", "Fe", "Cu"],
+        "correct": "Au"
+    },
+    {
+        "question": "Combien de dents a un adulte humain ?",
+        "answer": ["32", "28", "30", "36"],
+        "correct": "32"
+    },
+    {
+        "question": "Quel sport se joue avec un volant ?",
+        "answer": ["Badminton", "Tennis", "Squash", "Ping-pong"],
+        "correct": "Badminton"
+    },
+    {
+        "question": "Combien de joueurs y a-t-il dans une équipe de football ?",
+        "answer": ["11", "10", "12", "9"],
+        "correct": "11"
+    },
+    {
+        "question": "Dans quelle ville ont eu lieu les Jeux Olympiques de 2024 ?",
+        "answer": ["Paris", "Tokyo", "Los Angeles", "Londres"],
+        "correct": "Paris"
+    },
+    {
+        "question": "Quel pays a remporté la Coupe du Monde de football 2018 ?",
+        "answer": ["France", "Croatie", "Belgique", "Brésil"],
+        "correct": "France"
+    },
+    {
+        "question": "Combien de points vaut un essai au rugby ?",
+        "answer": ["5", "3", "7", "4"],
+        "correct": "5"
+    },
+    {
+        "question": "Quel sport pratique-t-on à Wimbledon ?",
+        "answer": ["Tennis", "Golf", "Cricket", "Polo"],
+        "correct": "Tennis"
+    },
+    {
+        "question": "Qui a composé la Symphonie n°9 'Ode à la joie' ?",
+        "answer": ["Beethoven", "Mozart", "Bach", "Chopin"],
+        "correct": "Beethoven"
+    },
+    {
+        "question": "Quel artiste est connu pour ses tableaux de tournesols ?",
+        "answer": ["Vincent van Gogh", "Claude Monet", "Pablo Picasso", "Salvador Dalí"],
+        "correct": "Vincent van Gogh"
+    },
+    {
+        "question": "Quel groupe a chanté 'Bohemian Rhapsody' ?",
+        "answer": ["Queen", "The Beatles", "Led Zeppelin", "Rolling Stones"],
+        "correct": "Queen"
+    },
+    {
+        "question": "Dans quel pays est né Mozart ?",
+        "answer": ["Autriche", "Allemagne", "Italie", "France"],
+        "correct": "Autriche"
+    },
+    {
+        "question": "Quel film met en scène le personnage de Simba ?",
+        "answer": ["Le Roi Lion", "Bambi", "La Belle et la Bête", "Tarzan"],
+        "correct": "Le Roi Lion"
+    },
+    {
+        "question": "Quelle est la monnaie utilisée au Japon ?",
+        "answer": ["Yen", "Won", "Yuan", "Ringgit"],
+        "correct": "Yen"
+    },
+    {
+        "question": "Qu'est-ce que le PIB ?",
+        "answer": ["Produit Intérieur Brut", "Prix Indicatif Brut", "Plan d'Investissement Bancaire", "Profit Industriel Brut"],
+        "correct": "Produit Intérieur Brut"
+    },
+    {
+        "question": "En quelle année a été fondée l'ONU ?",
+        "answer": ["1945", "1919", "1948", "1960"],
+        "correct": "1945"
+    },
+    {
+        "question": "Combien de pays composent l'Union européenne ?",
+        "answer": ["27", "28", "25", "30"],
+        "correct": "27"
+    },
+    {
+        "question": "Quel animal est le symbole de l'Australie ?",
+        "answer": ["Kangourou", "Koala", "Wombat", "Émeu"],
+        "correct": "Kangourou"
+    },
+    {
+        "question": "Quel est le langage de programmation le plus utilisé au monde ?",
+        "answer": ["JavaScript", "Python", "Java", "C++"],
+        "correct": "JavaScript"
+    },
+    {
+        "question": "Quelle entreprise a créé l'iPhone ?",
+        "answer": ["Apple", "Samsung", "Google", "Microsoft"],
+        "correct": "Apple"
+    },
+    {
+        "question": "Qui a fondé Microsoft ?",
+        "answer": ["Bill Gates", "Steve Jobs", "Elon Musk", "Mark Zuckerberg"],
+        "correct": "Bill Gates"
+    },
+    {
+        "question": "Quel réseau social a été créé par Mark Zuckerberg ?",
+        "answer": ["Facebook", "Twitter", "Instagram", "Snapchat"],
+        "correct": "Facebook"
+    },
+    {
+        "question": "Combien font 15 x 15 ?",
+        "answer": ["225", "200", "215", "250"],
+        "correct": "225"
+    },
+    {
+        "question": "Quel est le résultat de la racine carrée de 144 ?",
+        "answer": ["12", "14", "11", "13"],
+        "correct": "12"
+    },
+    {
+        "question": "Combien font 2 puissance 10 ?",
+        "answer": ["1024", "512", "2048", "256"],
+        "correct": "1024"
+    },
+    {
+        "question": "Quelle est la religion la plus pratiquée dans le monde ?",
+        "answer": ["Christianisme", "Islam", "Hindouisme", "Bouddhisme"],
+        "correct": "Christianisme"
+    },
+    {
+        "question": "Quelle est la langue la plus parlée dans le monde ?",
+        "answer": ["Anglais", "Mandarin", "Espagnol", "Hindi"],
+        "correct": "Anglais"
+    },
+    {
+        "question": "Quel est le plat national du Japon ?",
+        "answer": ["Sushi", "Ramen", "Tempura", "Onigiri"],
+        "correct": "Sushi"
     }
 ]
